@@ -74,6 +74,40 @@ export const FloatingNav: React.FC<FloatingNavProps> = ({ onManageCategories }) 
         }}
         onClose={() => setOpen(false)}
       >
+        {/* Close button */}
+        <button
+          onClick={() => setOpen(false)}
+          style={{
+            position: 'absolute',
+            top: 32,
+            right: 32,
+            background: 'rgba(255,255,255,0.07)',
+            border: '1px solid rgba(255,255,255,0.12)',
+            borderRadius: '50%',
+            width: 48,
+            height: 48,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            cursor: 'pointer',
+            color: 'rgba(255,255,255,0.6)',
+            fontSize: 20,
+            lineHeight: 1,
+            transition: 'all 0.2s',
+          }}
+          onMouseEnter={e => {
+            e.currentTarget.style.background = 'rgba(255,255,255,0.14)';
+            e.currentTarget.style.color = '#fff';
+          }}
+          onMouseLeave={e => {
+            e.currentTarget.style.background = 'rgba(255,255,255,0.07)';
+            e.currentTarget.style.color = 'rgba(255,255,255,0.6)';
+          }}
+          aria-label="Close menu"
+        >
+          ✕
+        </button>
+
         {/* All Tasks */}
         <div className="nav-item-reveal" style={{ animationDelay: '0ms' }}>
           <Typography.Title

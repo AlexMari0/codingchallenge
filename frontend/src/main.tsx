@@ -49,6 +49,7 @@ const premiumTheme = {
     Input: {
       borderRadius: 14,
       controlHeight: 48,
+      fontSize: 14,
       colorBgContainer: 'rgba(255,255,255,0.04)',
       colorBorder: 'rgba(255,255,255,0.10)',
       hoverBorderColor: 'rgba(255,255,255,0.25)',
@@ -56,6 +57,7 @@ const premiumTheme = {
     Select: {
       borderRadius: 14,
       controlHeight: 48,
+      fontSize: 14,
       colorBgContainer: 'rgba(255,255,255,0.04)',
       colorBorder: 'rgba(255,255,255,0.10)',
     },
