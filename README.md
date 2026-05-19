@@ -1,5 +1,7 @@
 # Industrix Full Stack Todo Application
 
+> **Language:** English (this document) | [Indonesia](README.id.md)
+
 A premium, full-stack Todo List Application built for the Industrix Full Stack Engineer Intern Coding Challenge.
 
 ## Features Implemented
