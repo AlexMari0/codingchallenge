@@ -203,6 +203,7 @@ Dokumentasi teknis lengkap dalam Bahasa Indonesia ada di folder [`docs/`](docs/)
 | [pagination-and-search.md](docs/pagination-and-search.md) | Pagination offset/limit & filter LIKE |
 | [technical-decisions.md](docs/technical-decisions.md) | Keputusan teknis & trade-off |
 | [testing-guide.md](docs/testing-guide.md) | Unit/integration test & Postman |
+| [docker.md](docs/docker.md) | Penjelasan implementasi Docker & pentingnya containerization |
 
 ---
 
